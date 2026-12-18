@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Santa Secret 2026 ❤️</title>
+<meta name="claude:search" content="Page de tirage au sort Santa Secret 2026. Chaque participant ouvre son lien personnel, confirme son prénom puis découvre à qui il offre un cadeau. Style carte de Noël rouge et vert avec neige qui tombe, paquet cadeau qui s'ouvre et confettis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#b3172b,#5c0a15);--card:light-dark(#fffaf3,#1d1416);--ink:light-dark(#2a1215,#fbeee9);--mut:light-dark(#7a5a5d,#c9aeb0);--gr:light-dark(#0f6b45,#3fbf85);--gold:#f2c14e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;display:grid;place-items:center;padding:24px 16px;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+main{width:min(460px,100%);background:var(--card);border-radius:24px;padding:28px 24px 32px;text-align:center;box-shadow:0 20px 60px #0005}
+svg.gift{width:150px;height:150px;display:block;margin:0 auto 12px}
+.lid{transform-origin:75px 62px;transition:transform .8s cubic-bezier(.3,1.6,.5,1)}
+.open .lid{transform:translateY(-34px) rotate(-14deg)}
+h1{font-size:38px;color:var(--bg)}
+:root[data-theme=dark] h1{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) h1{color:var(--gold)}}
+p{color:var(--mut);margin:10px 0 0}
+.who{font-family:Fraunces,Georgia,serif;font-size:46px;font-weight:900;color:var(--gr);margin:14px 0 4px;animation:pop .6s ease-out}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+button,input{font:inherit;min-height:48px;border-radius:14px}
+button{border:0;background:var(--gr);color:#fff;font-weight:700;padding:0 22px;cursor:pointer;margin:18px 6px 0}
+button.ghost{background:transparent;color:var(--mut);border:2px solid currentColor}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+form{display:flex;gap:8px;margin-top:18px}
+input{flex:1;border:2px solid var(--mut);background:transparent;color:var(--ink);padding:0 14px;font-size:18px;letter-spacing:.15em;text-transform:uppercase;text-align:center}
+form button{margin:0}
+.err{color:#d33;min-height:1.5em;font-size:15px}
+.hide{display:none}
+.heart{font-size:34px;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:22px;letter-spacing:.04em;color:var(--gr);margin-top:4px}
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite,sway ease-in-out infinite alternate}
+@keyframes fall{to{transform:translateY(110vh)}}
+@keyframes sway{from{margin-left:-12px}to{margin-left:12px}}
+main{position:relative;z-index:1}
+svg.gift{animation:wiggle 2.4s ease-in-out infinite}
+.open svg.gift{animation:none}
+@keyframes wiggle{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-6deg)}90%{transform:rotate(6deg)}95%{transform:rotate(-3deg)}}
+.burst{position:absolute;left:50%;top:90px;width:0;height:0}
+.burst b{position:absolute;width:8px;height:14px;border-radius:2px;animation:conf 1.4s ease-out forwards}
+@keyframes conf{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--x),var(--y)) rotate(540deg);opacity:0}}
+</style>
+<div id="snow" aria-hidden="true"></div>
+<main id="m">
+<div class="burst" id="burst" aria-hidden="true"></div>
+<svg class="gift" viewBox="0 0 150 150" aria-hidden="true">
+<rect x="22" y="66" width="106" height="74" rx="6" fill="#c8102e"/>
+<rect x="66" y="66" width="18" height="74" fill="#f2c14e"/>
+<g class="lid"><rect x="14" y="48" width="122" height="22" rx="6" fill="#e0263f"/><rect x="66" y="48" width="18" height="22" fill="#f2c14e"/>
+<path d="M75 48c-18-26-42-14-30-2 6 6 22 3 30 2zM75 48c18-26 42-14 30-2-6 6-22 3-30 2z" fill="#f2c14e" stroke="#c99a26" stroke-width="2"/></g>
+</svg>
+<h1>Santa Secret 2026</h1>
+<div class="brand heart" aria-hidden="true">❤️</div>
+
+<section id="s-code">
+<p>Ouvre le lien personnel que tu as reçu par message pour découvrir ton tirage.</p>
+<div class="err" id="err"></div>
+</section>
+
+<section id="s-ask" class="hide">
+<p>Avant de regarder…</p>
+<h2 class="who" id="gname" style="color:var(--ink)"></h2>
+<p>C'est bien toi ? Si ce lien n'est pas le tien, ferme la page sans aller plus loin.</p>
+<button id="yes">Oui, je découvre</button>
+</section>
+
+<section id="s-res" class="hide">
+<p>Cette année, tu offres un cadeau à</p>
+<div class="who" id="rname"></div>
+<p>Chut, c'est un secret 🤫</p>
+</section>
+</main>
+<script>
+{
+const D={"0d5c66b2ad4648bc16abe70ca48215439f2130afae4e5b63c3b473da52f9831a": "plLofO7L1eESnFIvB8MCMdLTEb+as7J86lucgnqK", "3b0deb687638b65cc396b35e1c6180ece6dd6250b6d76dd7de053145aa325e10": "zifyQpDD+xbtpM2AaLWmPi0Ho5zirKFMpZWq", "d078fa6a7569ea7e74a8adb408269d8d3820c49d1e3bf08bbb380f663ab93cd4": "bWiPlsE0qtIxWPUUtHHMOJQtDVBk2ifgiW/Jj+iyFtJn", "8d882c032ad5857209db6da9cead12ea6f4af715ec7e1f3f5b600b1636430e89": "+R41nO1g4TCPyZuod/kIbVfkuK4+aXcFmZKvbg==", "fd031edede839626d36c9324e476630ffff0328be98456740a9d8c1e5be1037f": "//IkMDNmSzyP/oRgh39RyPzb3n2LEdatQAzhHiGMyxMoH0O7jJby", "c69b8a6ab2912ff6eb45943c25c61124b2315cc9def35f2578daff51983d5804": "FJ3GHJ5drhZZYo54r5DrBOID91Hv1m+bur7jIAYSsEm0aA==", "80126b391f68f35a96e276a5ea379f1f8ff2e2aeca020d3c2ef1d6963eff7342": "pKT6GuOFQjz7446MtvPuQV5rX+ToypbdlXczEUcOAPw=", "9c6aed28e10df4f6ec7b75093737d0bc8efef37a738e3aef853fb10043c5fbb5": "dcsMN9z0qwCYa/CtqoJ0Yu/PQNlZm3WPe8R1pEsoQjyEEPV1E4Jm", "4311a32adefecb25cdf0a3fec26c01f79db3cd59ce1d5494c0460a22fe7991e9": "cQKnbmjZ/WqQ5iq+3obr5x4isVRoUWl8edk1U4Po/v8="};
+const $=i=>document.getElementById(i);
+const enc=s=>new TextEncoder().encode(s);
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+async function sha(s){return crypto.subtle.digest('SHA-256',enc(s))}
+async function dec(code){
+  const id=hex(await sha('santa-id:'+code));const ct=D[id];if(!ct)return null;
+  const c=Uint8Array.from(atob(ct),ch=>ch.charCodeAt(0));let k=new Uint8Array(0),i=0;
+  while(k.length<c.length){const h=new Uint8Array(await sha('santa-k:'+code+':'+i++));const n=new Uint8Array(k.length+h.length);n.set(k);n.set(h,k.length);k=n}
+  return JSON.parse(new TextDecoder().decode(c.map((x,j)=>x^k[j])));
+}
+let cur=null;
+async function go(code){
+  code=(code||'').trim().toUpperCase();if(!code)return;
+  let r=null;try{r=await dec(code)}catch(e){}
+  if(!r){$('err').textContent="Ce lien n'est pas complet : rouvre-le depuis ton message.";return}
+  cur=r;$('gname').textContent=r.g;
+  $('s-code').classList.add('hide');$('s-ask').classList.remove('hide');
+}
+const sn=$('snow');for(let i=0;i<60;i++){const f=document.createElement('i');const s=4+Math.random()*8;f.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;opacity:${.4+Math.random()*.6};animation-duration:${6+Math.random()*8}s,${3+Math.random()*3}s;animation-delay:-${Math.random()*14}s,-${Math.random()*3}s`;sn.appendChild(f)}
+$('yes').addEventListener('click',()=>{
+  $('rname').textContent=cur.r;$('s-ask').classList.add('hide');$('s-res').classList.remove('hide');$('m').classList.add('open');const cols=['#c8102e','#f2c14e','#0f6b45','#fff'];for(let i=0;i<40;i++){const b=document.createElement('b');const a=Math.random()*Math.PI*2,d=80+Math.random()*140;b.style.background=cols[i%4];b.style.setProperty('--x',Math.cos(a)*d+'px');b.style.setProperty('--y',Math.sin(a)*d-60+'px');$('burst').appendChild(b)}
+});
+const h=location.hash.slice(1);if(h)go(h);
+}
+</script>
+</body>
+</html>
